@@ -12,8 +12,8 @@ public class CsvPositionMain {
 
     public static void main(String[] args) {
         String csv = """
-                FirstName1,LastName1,01.01.2025
-                FirstName2,LastName2,12.12.2025
+                FirstName1,OtherName1,01.01.2025
+                FirstName2,OtherName2,12.12.2025
                 """;
 
         parseClassPerson(csv);
@@ -45,7 +45,6 @@ public class CsvPositionMain {
             CsvToBean<RecordPersonByPosition> parser =
                     new CsvToBeanBuilder<RecordPersonByPosition>(reader)
                             .withMappingStrategy(strategy)
-//                            .withType(RecordPersonByPosition.class)
                             .build();
 
             List<RecordPersonByPosition> output = parser.parse();

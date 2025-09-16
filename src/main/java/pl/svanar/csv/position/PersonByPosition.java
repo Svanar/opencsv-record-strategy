@@ -10,7 +10,7 @@ public class PersonByPosition {
     @CsvBindByPosition(position = 0)
     private String firstName;
     @CsvBindByPosition(position = 1)
-    private String lastName;
+    private String otherName;
     @CsvCustomBindByPosition(position = 2, converter = CustomDateConverter.class)
     private LocalDate date;
 
@@ -18,7 +18,7 @@ public class PersonByPosition {
     public String toString() {
         return "PersonByPosition{" +
                 "firstName='" + firstName + '\'' +
-                ", lastName='" + lastName + '\'' +
+                ", otherName='" + otherName + '\'' +
                 ", date=" + date +
                 '}';
     }
